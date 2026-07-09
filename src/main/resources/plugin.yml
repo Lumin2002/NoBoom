@@ -1,0 +1,6 @@
+name: NoBoom
+version: '${version}'
+
+main: cn.yuhiy.noBoom.NoBoom
+api-version: '26.1.2'
+load: POSTWORLD
